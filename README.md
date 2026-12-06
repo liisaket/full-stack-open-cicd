@@ -1,6 +1,18 @@
 # create-app
 Simple boilerplate
 
+# commands
+
+`npm ci` install dependencies
+
+`npm start` to run the dev server
+
+`npm run lint` to check style
+
+`npm run test` to run tests
+
+`npm run build` to make a production build
+
 # What?
 
 This boilerplate contains `React`, `express`, the required dependencies and a small amount of useful ones.
